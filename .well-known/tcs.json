@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "gltf-viewer",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "design",
+  "tags": [
+    "design",
+    "3d",
+    "gltf",
+    "glb",
+    "threejs",
+    "webgl"
+  ],
+  "suggestedName": "gltf-viewer",
+  "name": {
+    "ja": "glTF Viewer",
+    "en": "glTF Viewer"
+  },
+  "description": {
+    "ja": "ブラウザ上で .glb / .gltf 3D モデルをドラッグ＆ドロップして確認・検査できるオープンソースビューアです。ワイヤーフレーム表示、スタジオ照明、アニメーション再生、シーングラフ統計に対応します。",
+    "en": "An open-source offline 3D glTF / GLB model viewer and inspector powered by Three.js and inspired by donmccurdy/three-gltf-viewer, with local Draco decoding, lighting rigs, wireframe inspection, animation controls, and scene statistics."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "deploy/takoform-edge-v1/icon.svg"
+}
