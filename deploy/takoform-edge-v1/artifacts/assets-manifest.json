@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "path": "assets/index-B4KQkkch.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/assets/index-B4KQkkch.js",
+      "sha256": "3aec0139c5670c5ec6480531ef2e66b5fa23febb1854fbe447ba071a26a684fc",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/index-CCUoObAI.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/assets/index-CCUoObAI.css",
+      "sha256": "176e90e1d5aae155a1feaf6cf21f42bf5b4555446e5f7e9aa6421de33c1f24b5",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "favicon.svg",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/favicon.svg",
+      "sha256": "e860c655d0c7329c9f289a1555696d17e8938191406a669c38412abf67bad692",
+      "mediaType": "image/svg+xml"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "e5602e1564d7694fa7c7437ccf81f6f28f5399e290a3a93f99bd1e8ed73edb2e",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "libs/draco/draco_decoder.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/libs/draco/draco_decoder.js",
+      "sha256": "8625489da79a805f4f2a7d511c3e52d8b4085608a9d2a4d5f4f9de5db0aea04f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "libs/draco/draco_decoder.wasm",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/libs/draco/draco_decoder.wasm",
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+      "mediaType": "application/wasm"
+    },
+    {
+      "path": "libs/draco/draco_wasm_wrapper.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/gltf-viewer/e2ad8cefda53beff3d823522d088d381d6d24c97/deploy/takoform-edge-v1/artifacts/assets/libs/draco/draco_wasm_wrapper.js",
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+      "mediaType": "application/javascript"
+    }
+  ]
+}
